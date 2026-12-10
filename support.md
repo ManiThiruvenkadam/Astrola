@@ -25,9 +25,10 @@ Astrola Plus is billed through the **Apple App Store** or **Google Play**.
 
 Open **Profile → Astrola Plus → Restore** (or the restore option on the paywall) while signed into the same App Store / Play account used for the purchase.
 
-## Privacy
+## Privacy & Terms
 
-See the [Privacy Policy](PRIVACY.md). Birth details stay on your device; no Astrola account is required.
+- [Privacy Policy](PRIVACY.md) — birth details stay on your device; no Astrola account is required  
+- [Terms of Use (EULA)](TERMS.md) — including Astrola Plus subscription terms
 
 ## Contact
 
