@@ -32,7 +32,6 @@ Open **Profile → Astrola Plus → Restore** (or the restore option on the payw
 
 ## Contact
 
-Email: **support@astrola.app**  
-(If that inbox is not yet active, reply via App Store / Play Console support for Astrola.)
+Email: **mathiruvenkadam@gmail.com**
 
 We aim to respond within a few business days.

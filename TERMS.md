@@ -53,7 +53,7 @@ We may update these Terms of Use from time to time. The effective date above wil
 
 ## 10. Contact
 
-Questions about these terms: use the [Support](support.md) page or email **support@astrola.app**.
+Questions about these terms: use the [Support](support.md) page or email **mathiruvenkadam@gmail.com**.
 
 ## Related links
 
